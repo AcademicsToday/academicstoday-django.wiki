@@ -18,7 +18,8 @@ pip install gunicorn                     # Web-Server Helper
 pip install django-tenants               # Multi-Tenancy Handler
 pip install django-rq                    # Redis Queue Library
 pip install rq-scheduler                 # Redis Queue Scheduler Library
-pip install django-anymail[mailgun]      # Third-Party Email Service
+pip install django-anymail[mailgun]      # Third-Party Email
+pip install django-htmlmin               # HTML Minifier
 ```
 
 And run this command to save:
